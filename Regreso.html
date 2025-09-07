@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- 🧠 METADATOS Y ENLACES -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Libreria la Brigada</title>
+
+  <!-- ✅ Fuentes e íconos -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- 🎨 Hoja de estilos externa -->
+  <link rel="stylesheet" href="Pmarca.css">
+</head>
+
+<body>
+
+  <!-- 📞 BARRA SUPERIOR DE CONTACTO -->
+  <div class="top-contact">
+    <div class="contact-left">
+      <span>📞 Contáctanos al +502 3761-7482</span>
+    </div>
+    <div class="contact-right">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+    </div>
+  </div>
+
+  <!-- 🧭 ENCABEZADO PRINCIPAL -->
+  <header class="main-header">
+    <div class="nav-container">
+      <div class="logo-area">
+        <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+        <img src="LogoLibre.png" alt="Logo" class="logo-img" />
+      </div>
+
+      <div class="search-area">
+        <input type="search" placeholder="¿Qué necesitas?" />
+        <button><i class="fas fa-times"></i></button>
+      </div>
+
+       <div class="user-area">
+  <span id="abrirFormulario" style="cursor:pointer;">
+    <i class="fas fa-user-circle"></i> Formulario
+  </span>
+  <a href="#" class="cart"><i class="fas fa-shopping-cart"></i> 0 | Total: Q 0.00</a>
+</div>
+</div>
+
+  <nav class="main-menu">
+    <a href="index.html">Categorías</a>
+    <a href="Pmarca.html">Por Marca</a>
+    <a href="MasVendidos.html">Más vendidos</a>
+    <a href="Regreso.html">Regreso a clases</a>
+    <a href="sobreNosotros.html">Sobre nosotros</a>
+  </nav>
+  </header>
+
+  <!-- 🔵 SECCIÓN DE PRODUCTOS POR MARCA -->
+  <section style="padding: 40px; background-color: #f9f9f9;">
+    <div class="contenedor-principal" style="max-width: 1100px; margin: auto;">
+      <!-- Filtro de marca -->
+      <div style="display: flex; align-items: center; margin-bottom: 20px;">
+        <label for="marca" style="margin-right: 10px; font-weight: bold;">Marca:</label>
+        <select id="marca" style="padding: 8px; border-radius: 6px; border: 1px solid #ccc;">
+          <option value="todas">Todas</option>
+          <option value="bic">Norma</option>
+          <option value="tucan">Totto</option>
+          <option value="mapped">Maped</option>
+        </select>
+      </div>
+
+<!-- Productos Norma -->
+<div class="productos marca-bic">
+  <h2 class="titulo-seccion">PRODUCTOS NORMA</h2>
+  <div class="grid-productos">
+    <div class="producto-card">
+      <img src="Norma.png" alt="cuaderno azul norma">
+      <h3>Cuaderno azul de 100 hojas</h3>
+      <p>Comprar Cuaderno Norma diseño surtido - 100 hojas</p>
+      <p><strong>Q20.00</strong></p>
+      <button class="boton-agregar">Agregar</button>
+    </div>
+
+    <div class="producto-card">
+      <img src="NormaColor.png" alt="cuadernos colores norma">
+      <h3>cuaderno cosido</h3>
+      <p>Cuaderno Cosido College Libreta de Tareas Norma Color</p>
+      <p><strong>Q9.00</strong></p>
+      <button class="boton-agregar">Agregar</button>
+    </div>
+
+    <div class="producto-card">
+      <img src="NormaCuadro.png" alt="cuaderno de cuadros norma">
+      <h3>cuaderno de cuadricula</h3>
+      <p>Cuaderno Argollado Profesional Cuadro Grande Norma 100 Hojas</p>
+      <p><strong>Q12.00</strong></p>
+      <button class="boton-agregar">Agregar</button>
+    </div>
+    <div class="producto-card">
+      <img src="NormaUNo.png" alt="cuaderno profesional norma">
+      <h3>Cuaderno espiral</h3>
+      <p>Cuaderno Profesional Espiral Doble O Norma Uno Cuadro Grande 100 h.</p>
+      <p><strong>Q15.00</strong></p>
+      <button class="boton-agregar">Agregar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Productos totto -->
+<div class="productos marca-tucan">
+  <h2 class="titulo-seccion">PRODUCTOS TOTTO</h2>
+  <div class="grid-productos">
+    <div class="producto-card">
+      <img src="TottoNegra.png" alt="mochila totto negra">
+      <h3>Mochila negra</h3>
+      <p>Mochila Acuarela Totto</p>
+      <p><strong>Q4.50</strong></p>
+      <button class="boton-agregar">Agregar</button>
+    </div>
+
+    <div class="producto-card">
+      <img src="TottoGris.png" alt="mochila totto gris">
+      <h3>Mochila estampado de controles</h3>
+      <p>Mochila Rayol Totto Color Gris </p>
+      <p><strong>Q12.00</strong></p>
+      <button class="boton-agregar">Agregar</button>
+    </div>
+    <div class="producto-card">
+      <img src="TottoDinos.png" alt="mochila totto rayol azul">
+      <h3>mochila estampado de dinos</h3>
+      <p>Mochila Rayol Totto Color Azul</p>
+      <p><strong>Q3.25</strong></p>
+      <button class="boton-agregar">Agregar</button>
+    </div>
+    <div class="producto-card">
+      <img src="TottoGrafiti.png" alt="mochila totto estampado grafiti">
+      <h3>Mochila estampado de grafiti</h3>
+      <p>Mochila Escolar Con Rodos Bomper Renglon Glitter, Estampado Grafiti, Totto, Color Naranja</p>
+      <p><strong>Q5.00</strong></p>
+      <button class="boton-agregar">Agregar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Productos MAPED -->
+<div class="productos marca-mapped">
+  <h2 class="titulo-seccion">PRODUCTOS MAPED</h2>
+  <div class="grid-productos">
+    <div class="producto-card">
+      <img src="MapedZorro.png" alt="estuche estampado zorro para niñas">
+      <h3>Estuche mapped morado</h3>
+      <p>Cartuchera Maped femenino diseño surtido</p>
+      <p><strong>Q4.50</strong></p>
+      <button class="boton-agregar">Agregar</button>
+    </div>
+
+    <div class="producto-card">
+      <img src="MapedPizzara.png" alt="estuche tapa pizzarra">
+      <h3>Estuche escolar</h3>
+      <p>Estuche Escolar Con Tapa De Pizarra, Colores Surtidos.</p>
+      <p><strong>Q12.00</strong></p>
+      <button class="boton-agregar">Agregar</button>
+    </div>
+
+    <div class="producto-card">
+      <img src="MapedXXL.png" alt="estuche XXL">
+      <h3>Estuche XXL</h3>
+      <p>ESTUCHE MAPED XXL TRENDY VERDE</p>
+      <p><strong>Q3.25</strong></p>
+      <button class="boton-agregar">Agregar</button>
+    </div>
+
+    <div class="producto-card">
+      <img src="MapedZorroNiño.png" alt="estuche estampado zorro para niños">
+      <h3>Estuche Maped azul</h3>
+      <p>Portatpdo Azul Mini Cute Maped Multicolor</p>
+      <p><strong>Q5.00</strong></p>
+      <button class="boton-agregar">Agregar</button>
+    </div>
+  </div>
+</div>
+  </section>
+
+  <!-- 📩 FORMULARIO EN MODAL -->
+<div id="modalFormulario" class="modal">
+  <div class="modal-content">
+    <span class="cerrar">&times;</span>
+    <h2>📌 Envíanos tu consulta</h2>
+    <form id="reservaForm">
+      <label>Nombre completo *</label>
+      <input type="text" id="nombre" required>
+
+      <label>Correo electrónico *</label>
+      <input type="email" id="email" required>
+
+      <label>Teléfono *</label>
+      <input type="tel" id="telefono" required>
+
+      <label>Servicio / Producto *</label>
+      <select id="servicio" required>
+        <option value="">-- Selecciona --</option>
+        <option value="libros">Libros</option>
+        <option value="utiles">Útiles escolares</option>
+        <option value="otros">Otros</option>
+      </select>
+
+      <label>Fecha de interés</label>
+      <input type="date" id="fecha">
+
+      <label>Comentarios</label>
+      <textarea id="comentarios" rows="4"></textarea>
+
+      <button id="btnEnviar" type="submit">📤 Enviar</button>
+      <p id="mensaje"></p>
+    </form>
+  </div>
+</div>
+
+  <!-- 👣 PIE DE PÁGINA -->
+<footer style="background-color: #050d2e; color: white; padding: 20px; text-align: center; margin-top: 60px;">
+  <p>&copy; 2025 Librería Escolar. Todos los derechos reservados.</p>
+  <div style="max-width: 1100px; margin: auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px;">
+
+    <!-- 🏢 Información de la empresa -->
+    <div style="flex: 1 1 250px;">
+      <h3 style="color: var(--naranja-vibrante); margin-bottom: 10px;">Librería La Brigada</h3>
+      <p>Tu destino confiable para útiles escolares, libros y más.</p>
+      <p><i class="fas fa-map-marker-alt"></i> Zona 1, Ciudad de Guatemala</p>
+      <p><i class="fas fa-phone"></i> +502 3761-7482</p>
+      <p><i class="fas fa-envelope"></i> contacto@librerialabrigada.com</p>
+    </div>
+
+    <!-- 🔗 Enlaces rápidos -->
+    <div style="flex: 1 1 180px;">
+      <h4 style="color: var(--naranja-vibrante); margin-bottom: 10px;">Enlaces rápidos</h4>
+      <ul style="list-style: none; padding: 0;">
+        <li><a href="#" style="color: white; text-decoration: none;">Inicio</a></li>
+        <li><a href="#" style="color: white; text-decoration: none;">Productos</a></li>
+        <li><a href="#" style="color: white; text-decoration: none;">Ofertas</a></li>
+        <li><a href="#" style="color: white; text-decoration: none;">Contacto</a></li>
+        <li><a href="#" style="color: white; text-decoration: none;">Sobre nosotros</a></li>
+      </ul>
+    </div>
+
+    <!-- 📲 Redes sociales -->
+    <div style="flex: 1 1 180px;">
+      <h4 style="color: var(--naranja-vibrante); margin-bottom: 10px;">Síguenos</h4>
+      <a href="#" style="color: white; font-size: 20px; margin-right: 10px;"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" style="color: white; font-size: 20px; margin-right: 10px;"><i class="fab fa-instagram"></i></a>
+      <a href="#" style="color: white; font-size: 20px;"><i class="fab fa-whatsapp"></i></a>
+    </div>
+  </div>
+
+  <!-- 💬 Derechos reservados -->
+  <div style="text-align: center; margin-top: 30px; border-top: 1px solid #444; padding-top: 15px;">
+    © 2025 Librería La Brigada. Todos los derechos reservados.
+  </div>
+</footer>
+
+  <!-- 🔁 SCRIPT PARA FILTRAR -->
+  <script>
+    document.getElementById('marca').addEventListener('change', function () {
+      const marcaSeleccionada = this.value;
+      const secciones = document.querySelectorAll('.productos');
+
+      secciones.forEach(seccion => {
+        if (marcaSeleccionada === 'todas') {
+          seccion.style.display = 'block';
+        } else {
+          if (seccion.classList.contains(`marca-${marcaSeleccionada}`)) {
+            seccion.style.display = 'block';
+          } else {
+            seccion.style.display = 'none';
+          }
+        }
+      });
+    });
+  </script>
+
+  <script>
+  const modal = document.getElementById("modalFormulario");
+  const abrir = document.getElementById("abrirFormulario");
+  const cerrar = document.querySelector(".cerrar");
+
+  abrir.addEventListener("click", () => {
+    modal.style.display = "flex";
+  });
+
+  cerrar.addEventListener("click", () => {
+    modal.style.display = "none";
+  });
+
+  window.addEventListener("click", (e) => {
+    if (e.target === modal) {
+      modal.style.display = "none";
+    }
+  });
+
+  <script type="module">
+  // --- Importar SDKs de Firebase (CDN modular) ---
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/9.6.1/firebase-app.js";
+  import { getFirestore, collection, addDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore.js";
+
+  // --- Configuración de tu app (reemplaza con tu config de Firebase Console) ---
+  const firebaseConfig = {
+    apiKey: "TU_API_KEY",
+    authDomain: "TU_PROJECT_ID.firebaseapp.com",
+    projectId: "TU_PROJECT_ID",
+    storageBucket: "TU_PROJECT_ID.appspot.com",
+    messagingSenderId: "TU_SENDER_ID",
+    appId: "TU_APP_ID"
+  };
+
+  // --- Inicializar Firebase + Firestore ---
+  const app = initializeApp(firebaseConfig);
+  const db  = getFirestore(app);
+
+  // --- Utilidades simples ---
+  const $ = (sel) => document.querySelector(sel);
+  const form = $('#reservaForm');
+  const btn  = $('#btnEnviar');
+  const msg  = $('#mensaje');
+
+  // --- Validación ligera extra ---
+  const isEmail = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+  const isPhone = (v) => /^[0-9+\-\s]{8,}$/.test(v);
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    // Tomar valores
+    const nombre = $('#nombre').value.trim();
+    const email = $('#email').value.trim();
+    const telefono = $('#telefono').value.trim();
+    const servicio = $('#servicio').value;
+    const fechaStr = $('#fecha').value; // yyyy-mm-dd del input date
+    const comentarios = $('#comentarios').value.trim();
+
+    // Validación básica
+    if (!nombre || !isEmail(email) || !isPhone(telefono) || !servicio || !fechaStr) {
+      msg.textContent = "❗ Revisa los campos obligatorios.";
+      msg.style.color = "#b10039";
+      return;
+    }
+
+    // Preparar payload
+    const data = {
+      nombre,
+      email,
+      telefono,
+      servicio,                // "manicura" | "pestanas" | "cabello"
+      fecha: fechaStr,         // lo guardamos como string (simple)
+      comentarios,
+      createdAt: serverTimestamp()  // sello de tiempo del servidor
+    };
+
+    // Enviar
+    try {
+      btn.disabled = true;
+      btn.textContent = "Guardando...";
+      const ref = await addDoc(collection(db, "reservas"), data);
+
+      msg.textContent = "✅ Reserva guardada correctamente. ID: " + ref.id;
+      msg.style.color = "#0e7c3a";
+      form.reset();
+    } catch (err) {
+      console.error(err);
+      msg.textContent = "❌ Error al guardar la reserva. Intenta de nuevo.";
+      msg.style.color = "#b10039";
+    } finally {
+      btn.disabled = false;
+      btn.textContent = "Reservar";
+    }
+  });
+</script>
+
+</script>
+</body>
+</html>
